@@ -5,8 +5,6 @@ description: 'This resource provides information on the work done by Oliver Lutz
 file: /courses/4-367-studio-seminar-in-public-art-spring-2006/ddcf0b84b7d8fa4f04fca1f75bab52bc_oliverlutz.pdf
 file_size: 383208
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

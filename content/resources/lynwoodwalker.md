@@ -5,8 +5,6 @@ description: 'This resource provides information on the work done by Lynwood Wal
 file: /courses/4-367-studio-seminar-in-public-art-spring-2006/ee3d8517bf80239dd0d450c3fe6a2f17_lynwoodwalker.pdf
 file_size: 454451
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

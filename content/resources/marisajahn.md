@@ -5,8 +5,6 @@ description: 'This resource provides information on the work done by Marisa Jahn
 file: /courses/4-367-studio-seminar-in-public-art-spring-2006/1b7858bbde97729620867d122f040616_marisajahn.pdf
 file_size: 372354
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

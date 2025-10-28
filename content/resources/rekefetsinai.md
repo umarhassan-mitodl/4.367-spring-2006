@@ -5,8 +5,6 @@ description: 'This resource provides information on the work done by Rekefet Sin
 file: /courses/4-367-studio-seminar-in-public-art-spring-2006/10c458bebc6083fce072eb1eb3c66e51_rekefetsinai.pdf
 file_size: 1092057
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

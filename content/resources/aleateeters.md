@@ -5,8 +5,6 @@ description: 'This resource provides information on the work done by Alea Teeter
 file: /courses/4-367-studio-seminar-in-public-art-spring-2006/b54eedd21c3a96dcb3588e195870527c_aleateeters.pdf
 file_size: 507579
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

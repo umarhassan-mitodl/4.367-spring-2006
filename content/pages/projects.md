@@ -2,8 +2,6 @@
 content_type: page
 description: This section provides a number of student work files created for class
   publication.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 ocw_type: CourseSection

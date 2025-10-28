@@ -5,8 +5,6 @@ description: 'This resource provides information on the work done by Emily Ambs 
 file: /courses/4-367-studio-seminar-in-public-art-spring-2006/8bfe437e7bbd9060339a3c85989d06d3_emilyambs.pdf
 file_size: 419789
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

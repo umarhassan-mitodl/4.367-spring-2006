@@ -2,8 +2,6 @@
 content_type: page
 description: This section provides information on the course syllabus and the readings
   required for the course.
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Syllabus
@@ -41,7 +39,7 @@ McShine, Kynaston. _The Museum as Muse: Artists Reflect_. New York, NY: Museum o
 
 Greenberg, Reesa, Bruce W. Ferguson, and Sandy Nairne, eds. _Thinking About Exhibitions_. New York, NY: Routledge, 1996. ISBN: 0415115892.
 
-[![Buy at MIT Press](/images/mp_logo.gif)](https://mitpress.mit.edu/books/museums-ruins) Crimp, Douglas. [_On the Museum's Ruins_](https://mitpress.mit.edu/books/museums-ruins). Cambridge, MA: MIT Press, 1993. ISBN: 0262032090.
+{{% resource_link "52f864d9-7422-4c95-8b36-66fa32c5764b" "![Buy at MIT Press](/images/mp_logo.gif)" %}} Crimp, Douglas. {{% resource_link "52f864d9-7422-4c95-8b36-66fa32c5764b" "_On the Museum's Ruins_" %}}. Cambridge, MA: MIT Press, 1993. ISBN: 0262032090.
 
 Putnam, James. _Art and Artifact: The Museum as Medium_. New York, NY: Thames & Hudson, 2001. ISBN: 0500237905.
 

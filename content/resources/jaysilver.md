@@ -5,8 +5,6 @@ description: 'This resource provides information on the structure and components
 file: /courses/4-367-studio-seminar-in-public-art-spring-2006/f6a9bc30d0f1e2924c8eb3271f001586_jaysilver.pdf
 file_size: 581876
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
